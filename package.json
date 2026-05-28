@@ -8,9 +8,9 @@
     "build": "vite build",
     "storybook": "storybook dev -p 6006 -c storybook",
     "build-storybook": "storybook build -c storybook",
-    "chromatic": "chromatic --project-token=$CHROMATIC_PROJECT_TOKEN --config-file visual-regression/chromatic/chromatic.config.json",
-    "chromatic:strict": "chromatic --project-token=$CHROMATIC_PROJECT_TOKEN --config-file visual-regression/chromatic/chromatic.strict.config.json --exit-zero-on-changes=false",
-  "chromatic:error-demo": "VITE_CHROMATIC_ERROR_DEMO_SEED=$(date +%s) chromatic --project-token=$CHROMATIC_PROJECT_TOKEN --config-file visual-regression/chromatic/chromatic.strict.config.json --exit-zero-on-changes=false --force-rebuild",
+    "chromatic": "chromatic --project-token=chpt_9f5b671d04e0b73 --config-file visual-regression/chromatic/chromatic.config.json",
+    "chromatic:strict": "chromatic --project-token=chpt_9f5b671d04e0b73 --config-file visual-regression/chromatic/chromatic.strict.config.json --exit-zero-on-changes=false",
+    "chromatic:error-demo": "VITE_CHROMATIC_ERROR_DEMO_SEED=$(date +%s) chromatic --project-token=chpt_9f5b671d04e0b73 --config-file visual-regression/chromatic/chromatic.strict.config.json --exit-zero-on-changes=false --force-rebuild",
     "test": "vitest run",
     "lint": "eslint ."
   },
@@ -25,7 +25,7 @@
     "@storybook/addon-interactions": "^8.6.14",
     "@storybook/react-vite": "^8.6.14",
     "@testing-library/jest-dom": "^6.6.3",
-    "@testing-library/react": "^16.1.0",
+    "@testing-library/react": "^16.3.2",
     "@vitejs/plugin-react": "^4.3.4",
     "chromatic": "^17.0.1",
     "eslint": "^9.17.0",
@@ -33,7 +33,7 @@
     "eslint-plugin-react-hooks": "^5.1.0",
     "globals": "^15.13.0",
     "jsdom": "^25.0.1",
-    "storybook": "^8.6.14",
+    "storybook": "^8.6.18",
     "vite": "^6.0.5",
     "vitest": "^2.1.8"
   }
